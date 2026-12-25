@@ -109,4 +109,10 @@ Feel free to contact me. I'd be happy to assist. You can reach me through [zarap
 
 ---
 
+## 📄 License
+
+Free to use, change and share under the [MIT License](LICENSE). Just keep the copyright notice.
+
+---
+
 Created by **[Zara Palevani](https://www.linkedin.com/in/zara-palevani/)**, an operations leader who believes AI can do the checking, but a person should do the approving.
