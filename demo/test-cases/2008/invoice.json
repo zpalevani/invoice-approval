@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2008",
+  "customer": "Coral Spa",
+  "billingEmail": "billing@coralspa.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Brand refresh",
+      "amount": 4800
+    }
+  ],
+  "total": 4800,
+  "contractAmount": 4800
+}

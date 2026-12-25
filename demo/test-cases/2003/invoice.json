@@ -1,0 +1,19 @@
+{
+  "invoiceNumber": "2003",
+  "customer": "Lake Hotel",
+  "billingEmail": "billing@lakehotel.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Photo gallery",
+      "amount": 4000
+    },
+    {
+      "description": "Extra work: video header, 4 hours at $150",
+      "amount": 600
+    }
+  ],
+  "total": 4600,
+  "contractAmount": 4000
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2005",
+  "customer": "Ridge Cycles",
+  "billingEmail": "billing@ridgecycles.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Product catalog",
+      "amount": 3000
+    }
+  ],
+  "total": 3000,
+  "contractAmount": 3000
+}

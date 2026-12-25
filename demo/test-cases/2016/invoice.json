@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2016",
+  "customer": "Delta Freight",
+  "billingEmail": "billing@deltafreight.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Support, 8 hours at $150",
+      "amount": 1200
+    }
+  ],
+  "total": 1200,
+  "contractAmount": 1200
+}

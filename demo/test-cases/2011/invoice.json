@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2011",
+  "customer": "Sage Yoga",
+  "billingEmail": "billing@sageyoga.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Class schedule system",
+      "amount": 5000
+    }
+  ],
+  "total": 5000,
+  "contractAmount": 5000
+}

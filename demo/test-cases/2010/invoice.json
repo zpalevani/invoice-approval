@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2010",
+  "customer": "Willow Vet",
+  "billingEmail": "billing@willowvet.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Appointment app design, less 10% agreed discount",
+      "amount": 4500
+    }
+  ],
+  "total": 4500,
+  "contractAmount": 5000
+}

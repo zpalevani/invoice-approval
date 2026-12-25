@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2019",
+  "customer": "Cobalt Labs",
+  "billingEmail": "billing@cobaltlabs.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Data dashboard",
+      "amount": 7000
+    }
+  ],
+  "total": 7000,
+  "contractAmount": 7000
+}

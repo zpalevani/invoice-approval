@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2004",
+  "customer": "Fern Florist",
+  "billingEmail": "billing@fernflorist.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Online shop setup",
+      "amount": 4000
+    }
+  ],
+  "total": 4000,
+  "contractAmount": 4000
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2012",
+  "customer": "Stone Builders",
+  "billingEmail": "billing@stonebuilders.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Company website",
+      "amount": 6000
+    }
+  ],
+  "total": 6000,
+  "contractAmount": 6000
+}

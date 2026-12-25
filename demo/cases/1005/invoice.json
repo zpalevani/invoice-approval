@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "1005",
+  "customer": "Summit Travel",
+  "billingEmail": "finance@summittravel.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Booking page redesign",
+      "amount": 8000
+    }
+  ],
+  "total": 8000,
+  "contractAmount": 8000
+}

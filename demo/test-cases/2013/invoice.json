@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2013",
+  "customer": "Meadow School",
+  "billingEmail": "billing@meadowschool.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Stage 1 of 2: design",
+      "amount": 4000
+    }
+  ],
+  "total": 4000,
+  "contractAmount": 8000
+}

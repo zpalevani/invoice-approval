@@ -10,3 +10,6 @@ _Reports/
 
 # Put real customer files here if you keep them inside this project
 customers/
+
+# Demo reports, recreated on each run
+demo/results/latest-*

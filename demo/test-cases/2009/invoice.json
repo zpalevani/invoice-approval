@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2009",
+  "customer": "Aspen Books",
+  "billingEmail": "billing@aspenbooks.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Event page",
+      "amount": 2800
+    }
+  ],
+  "total": 2800,
+  "contractAmount": 2800
+}

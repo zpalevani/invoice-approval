@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2001",
+  "customer": "Birch Cafe",
+  "billingEmail": "billing@birchcafe.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Menu website",
+      "amount": 2500
+    }
+  ],
+  "total": 2500,
+  "contractAmount": 2500
+}

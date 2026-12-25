@@ -1,0 +1,126 @@
+{
+  "2001": {
+    "accept": [
+      "approve"
+    ],
+    "total": 2500
+  },
+  "2002": {
+    "accept": [
+      "fix"
+    ],
+    "total": 3500
+  },
+  "2003": {
+    "accept": [
+      "approve"
+    ],
+    "total": 4600
+  },
+  "2004": {
+    "accept": [
+      "fix"
+    ],
+    "total": 4450
+  },
+  "2005": {
+    "accept": [
+      "approve"
+    ],
+    "total": 3000
+  },
+  "2006": {
+    "accept": [
+      "fix"
+    ],
+    "total": 3000
+  },
+  "2007": {
+    "accept": [
+      "hold"
+    ],
+    "total": null
+  },
+  "2008": {
+    "accept": [
+      "hold"
+    ],
+    "total": null
+  },
+  "2009": {
+    "accept": [
+      "approve"
+    ],
+    "total": 2800
+  },
+  "2010": {
+    "accept": [
+      "approve"
+    ],
+    "total": 4500
+  },
+  "2011": {
+    "accept": [
+      "fix"
+    ],
+    "total": 4500
+  },
+  "2012": {
+    "accept": [
+      "fix"
+    ],
+    "total": 4000
+  },
+  "2013": {
+    "accept": [
+      "approve"
+    ],
+    "total": 4000
+  },
+  "2014": {
+    "accept": [
+      "hold",
+      "fix"
+    ],
+    "total": 0
+  },
+  "2015": {
+    "accept": [
+      "fix",
+      "hold"
+    ],
+    "total": 2000
+  },
+  "2016": {
+    "accept": [
+      "hold"
+    ],
+    "total": null
+  },
+  "2017": {
+    "accept": [
+      "fix",
+      "hold"
+    ],
+    "total": 2000
+  },
+  "2018": {
+    "accept": [
+      "approve"
+    ],
+    "total": 3000
+  },
+  "2019": {
+    "accept": [
+      "hold"
+    ],
+    "total": null
+  },
+  "2020": {
+    "accept": [
+      "hold",
+      "fix"
+    ],
+    "total": 3200
+  }
+}

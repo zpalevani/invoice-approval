@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2015",
+  "customer": "Ivy Interiors",
+  "billingEmail": "billing@ivyinteriors.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Portfolio page",
+      "amount": 2000
+    }
+  ],
+  "total": 2000,
+  "contractAmount": 2000
+}

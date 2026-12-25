@@ -1,0 +1,19 @@
+{
+  "invoiceNumber": "2018",
+  "customer": "Tulip Daycare",
+  "billingEmail": "billing@tulipdaycare.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Monthly care plan: October",
+      "amount": 1500
+    },
+    {
+      "description": "Monthly care plan: November",
+      "amount": 1500
+    }
+  ],
+  "total": 3000,
+  "contractAmount": 1500
+}

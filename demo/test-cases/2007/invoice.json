@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2007",
+  "customer": "Elm Accounting",
+  "billingEmail": "billing@elmaccounting.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Client portal",
+      "amount": 5500
+    }
+  ],
+  "total": 5500,
+  "contractAmount": 5500
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "1002",
+  "customer": "Harbor Gym",
+  "billingEmail": "accounts@harborgym.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Email campaign setup",
+      "amount": 4400
+    }
+  ],
+  "total": 4400,
+  "contractAmount": 4000
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2017",
+  "customer": "Onyx Audio",
+  "billingEmail": "billing@onyxaudio.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Podcast page",
+      "amount": 2800
+    }
+  ],
+  "total": 2800,
+  "contractAmount": 2000
+}

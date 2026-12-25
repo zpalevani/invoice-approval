@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1001",
+    "customer": "Maple Dental",
+    "total": 3000,
+    "contractAmount": 3000,
+    "passed": true,
+    "flags": []
+  },
+  {
+    "id": "1002",
+    "customer": "Harbor Gym",
+    "total": 4400,
+    "contractAmount": 4000,
+    "passed": false,
+    "flags": [
+      "$400 above contract"
+    ]
+  },
+  {
+    "id": "1003",
+    "customer": "Cedar Law",
+    "total": 5000,
+    "contractAmount": 6000,
+    "passed": false,
+    "flags": [
+      "$1,000 below contract"
+    ]
+  },
+  {
+    "id": "1004",
+    "customer": "Orchard Foods",
+    "total": 5000,
+    "contractAmount": 5000,
+    "passed": true,
+    "flags": []
+  },
+  {
+    "id": "1005",
+    "customer": "Summit Travel",
+    "total": 8000,
+    "contractAmount": 8000,
+    "passed": true,
+    "flags": []
+  }
+]

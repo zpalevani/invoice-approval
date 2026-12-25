@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2014",
+  "customer": "Quarry Gym",
+  "billingEmail": "billing@quarrygym.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Stage 2 of 2: build",
+      "amount": 4000
+    }
+  ],
+  "total": 4000,
+  "contractAmount": 8000
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "1004",
+  "customer": "Orchard Foods",
+  "billingEmail": "ap@orchardfoods.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Product launch page",
+      "amount": 5000
+    }
+  ],
+  "total": 5000,
+  "contractAmount": 5000
+}

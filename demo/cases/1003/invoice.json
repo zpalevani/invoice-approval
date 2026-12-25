@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "1003",
+  "customer": "Cedar Law",
+  "billingEmail": "office@cedarlaw.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Brand and brochure package",
+      "amount": 5000
+    }
+  ],
+  "total": 5000,
+  "contractAmount": 6000
+}

@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2002",
+  "customer": "Pine Physio",
+  "billingEmail": "billing@pinephysio.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Booking form",
+      "amount": 5300
+    }
+  ],
+  "total": 5300,
+  "contractAmount": 3500
+}

@@ -7,6 +7,10 @@ Ops people know the fix: check the invoice against the contract, the work and th
 
 So I built a simple workflow to do that first check. **It's a starting point for a small business that wants to test this with AI, not a finished product.**
 
+![The demo: five made-up invoices are checked by fixed rules, then by an AI agent, and a person makes each decision](demo/invoice-demo.gif)
+
+*My first version, on made-up invoices. Watch invoice 1005: the customer was disputing the bill and the agent still recommended approving it. The person put it on hold. I've since added a rule that holds every dispute, and I kept the video because it shows why a person decides.*
+
 ---
 
 ## 💡 How it works
@@ -72,6 +76,12 @@ It starts with six made-up clients, so you can see it work before you use your o
 
 Run it again and it skips what it already checked. `check-all-again.bat` starts over.
 
+### Just want the demo?
+
+The [`demo`](demo) folder has the example from the video. To click through it, download the files and open `demo/index.html`. Nothing to install, and it doesn't use AI. It replays saved results.
+
+To run it for real, see the [demo guide](demo/README.md).
+
 ---
 
 ## 🧪 Where this stands
@@ -96,6 +106,7 @@ I'd rather tell you now than have you find out later.
 | `TEAM-GUIDE.md` | A one-page guide for your team |
 | `form-filing/` | Optional: a Google Form that files documents into client folders |
 | `practice/` | The made-up clients |
+| `demo/` | The demo from the video, and a 20-invoice test |
 
 **To use your own folder:** give each client a folder with `Contract`, `Work notes`, `Emails` and `Invoices to check` inside. Then change `reviewFolder` in `config.json`.
 

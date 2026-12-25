@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "2020",
+  "customer": "Juniper Council",
+  "billingEmail": "billing@junipercouncil.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Accessibility review",
+      "amount": 3200
+    }
+  ],
+  "total": 3200,
+  "contractAmount": 3200
+}

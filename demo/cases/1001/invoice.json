@@ -1,0 +1,15 @@
+{
+  "invoiceNumber": "1001",
+  "customer": "Maple Dental",
+  "billingEmail": "billing@mapledental.example",
+  "issueDate": "2026-12-01",
+  "dueDate": "2026-12-31",
+  "lines": [
+    {
+      "description": "Website refresh",
+      "amount": 3000
+    }
+  ],
+  "total": 3000,
+  "contractAmount": 3000
+}
