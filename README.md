@@ -105,7 +105,7 @@ I'd rather tell you now than have you find out later.
 
 ## 💚 Are you a non-profit?
 
-Feel free to contact me. I'd be happy to assist. You can reach me through [zarapalevani.com](https://zarapalevani.com) or on [LinkedIn](https://www.linkedin.com/in/zara-palevani/).
+Feel free to contact me. I'd be happy to assist. You can reach me through on [LinkedIn](https://www.linkedin.com/in/zara-palevani/).
 
 ---
 
