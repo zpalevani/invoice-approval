@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.local
+.env.production
+.dev.vars
+
+# Results and history can contain customer details
+history.json
+_Reports/
+
+# Put real customer files here if you keep them inside this project
+customers/
